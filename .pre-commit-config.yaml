@@ -24,11 +24,10 @@ repos:
   - id: detect-private-key
   - id: forbid-new-submodules
 
-- repo: https://github.com/jackdewinter/pymarkdown
-  rev: v0.9.42
+- repo: https://github.com/akiomik/mado
+  rev: v0.4.0
   hooks:
-  - id: pymarkdown
-    additional_dependencies: [wcwidth, ruamel.yaml]
+  - id: mado
 
 - repo: https://github.com/macisamuele/language-formatters-pre-commit-hooks
   rev: v2.16.0
@@ -36,7 +35,7 @@ repos:
   - id: pretty-format-yaml
     args: [--autofix, --indent, '2']
 - repo: https://github.com/python-jsonschema/check-jsonschema
-  rev: 0.39.0
+  rev: 0.40.0
   hooks:
   - id: check-renovate
     additional_dependencies: [json5]
